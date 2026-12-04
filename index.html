@@ -3,23 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مصطفى صقر | نظام ذكاء العمليات وتكاليف مصانع الأعلاف</title>
+    <title>مصطفى صقر | منظومة ذكاء العمليات وتكاليف مصانع الأعلاف</title>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
     <style>
         :root {
-            --bg-dark: #090d16;
+            --bg-dark: #070b14;
             --bg-card: #111827;
-            --bg-card-hover: #1a2333;
+            --bg-card-hover: #182236;
             --gold: #f59e0b;
             --gold-light: #fbbf24;
             --emerald: #10b981;
             --cyan: #06b6d4;
+            --purple: #a855f7;
             --danger: #ef4444;
             --text-main: #f8fafc;
             --text-muted: #94a3b8;
-            --border-color: rgba(245, 158, 11, 0.2);
+            --border-color: rgba(245, 158, 11, 0.25);
         }
 
         * {
@@ -36,58 +37,54 @@
             overflow-x: hidden;
         }
 
-        /* Header / Navbar */
+        /* Top Header */
         header {
-            background: rgba(9, 13, 22, 0.92);
+            background: rgba(7, 11, 20, 0.95);
             backdrop-filter: blur(12px);
             border-bottom: 1px solid var(--border-color);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
             padding: 1rem 5%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-        }
-
-        .brand {
-            display: flex;
-            flex-direction: column;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
         }
 
         .brand-name {
-            font-size: 1.4rem;
+            font-size: 1.35rem;
             font-weight: 900;
             color: var(--gold);
-            letter-spacing: 0.5px;
+            display: block;
         }
 
         .brand-title {
-            font-size: 0.85rem;
+            font-size: 0.82rem;
             color: var(--text-muted);
         }
 
-        .nav-cta {
-            background: linear-gradient(135deg, var(--gold), #d97706);
+        .btn-whatsapp-sm {
+            background: #25d366;
             color: #000;
-            padding: 0.6rem 1.4rem;
+            padding: 0.55rem 1.2rem;
             border-radius: 8px;
             text-decoration: none;
             font-weight: 800;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
+            font-size: 0.9rem;
+            transition: 0.2s;
         }
 
-        .nav-cta:hover {
+        .btn-whatsapp-sm:hover {
             transform: translateY(-2px);
-            box-shadow: 0 4px 20px rgba(245, 158, 11, 0.4);
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
         }
 
-        /* Hero Section */
-        .hero {
-            padding: 5rem 5% 4rem;
+        /* Hero Compact Banner */
+        .hero-banner {
+            padding: 2.8rem 5% 2rem;
             text-align: center;
-            background: radial-gradient(circle at top center, rgba(245, 158, 11, 0.14), transparent 60%);
+            background: radial-gradient(circle at top center, rgba(245, 158, 11, 0.12), transparent 70%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
         }
 
         .badge {
@@ -95,283 +92,255 @@
             background: rgba(245, 158, 11, 0.15);
             color: var(--gold-light);
             border: 1px solid var(--border-color);
-            padding: 0.4rem 1.2rem;
+            padding: 0.3rem 1rem;
             border-radius: 50px;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             font-weight: 700;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
         }
 
-        .hero h1 {
-            font-size: 2.8rem;
+        .hero-banner h1 {
+            font-size: 2.2rem;
             font-weight: 900;
-            line-height: 1.3;
-            max-width: 920px;
-            margin: 0 auto 1.5rem;
+            max-width: 850px;
+            margin: 0 auto 0.8rem;
         }
 
-        .hero h1 span {
+        .hero-banner h1 span {
             color: var(--gold);
         }
 
-        .hero p {
-            font-size: 1.2rem;
+        .hero-banner p {
             color: var(--text-muted);
-            max-width: 800px;
-            margin: 0 auto 2.5rem;
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 1.05rem;
         }
 
-        .hero-stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 1.5rem;
-            max-width: 980px;
-            margin: 3rem auto 0;
+        /* Navigation Tabs Bar */
+        .tabs-container {
+            background: #0d1322;
+            padding: 1rem 5%;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+            position: sticky;
+            top: 72px;
+            z-index: 900;
         }
 
-        .stat-box {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            padding: 1.5rem;
-            border-radius: 12px;
-        }
-
-        .stat-num {
-            font-size: 2rem;
-            font-weight: 900;
-            color: var(--emerald);
-        }
-
-        .stat-label {
-            font-size: 0.95rem;
-            color: var(--text-muted);
-        }
-
-        /* Section Styling */
-        section {
-            padding: 4.5rem 5%;
-            max-width: 1280px;
+        .tabs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+            max-width: 1200px;
             margin: 0 auto;
         }
 
-        .section-header {
-            text-align: center;
-            margin-bottom: 3.5rem;
-        }
-
-        .section-header h2 {
-            font-size: 2.2rem;
-            font-weight: 800;
-            margin-bottom: 0.8rem;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 1.1rem;
-        }
-
-        /* Problem Grid */
-        .problem-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.5rem;
-        }
-
-        .problem-card {
+        .tab-btn {
             background: var(--bg-card);
-            border-right: 4px solid var(--danger);
-            padding: 1.8rem;
-            border-radius: 12px;
+            color: var(--text-muted);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 0.75rem 1.3rem;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
-        .problem-card h3 {
-            color: #fca5a5;
-            margin-bottom: 0.8rem;
-            font-size: 1.15rem;
+        .tab-btn:hover {
+            border-color: var(--gold);
+            color: var(--text-main);
         }
 
-        /* Core Features */
-        .features-grid {
+        /* Distinct Active Colors for Each Tab */
+        .tab-btn.active-gold {
+            background: rgba(245, 158, 11, 0.18);
+            border-color: var(--gold);
+            color: var(--gold-light);
+            box-shadow: 0 0 15px rgba(245, 158, 11, 0.2);
+        }
+
+        .tab-btn.active-cyan {
+            background: rgba(6, 182, 212, 0.18);
+            border-color: var(--cyan);
+            color: #67e8f9;
+            box-shadow: 0 0 15px rgba(6, 182, 212, 0.2);
+        }
+
+        .tab-btn.active-purple {
+            background: rgba(168, 85, 247, 0.2);
+            border-color: var(--purple);
+            color: #e9d5ff;
+            box-shadow: 0 0 15px rgba(168, 85, 247, 0.25);
+        }
+
+        .tab-btn.active-emerald {
+            background: rgba(16, 185, 129, 0.18);
+            border-color: var(--emerald);
+            color: #6ee7b7;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.2);
+        }
+
+        .pill-new {
+            background: var(--purple);
+            color: #fff;
+            font-size: 0.7rem;
+            padding: 0.1rem 0.45rem;
+            border-radius: 4px;
+        }
+
+        /* Tab Content Sections */
+        .tab-panel {
+            display: none;
+            padding: 3.5rem 5%;
+            max-width: 1250px;
+            margin: 0 auto;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .tab-panel.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .panel-header {
+            margin-bottom: 2.5rem;
+            padding-right: 1rem;
+            border-right: 4px solid var(--gold);
+        }
+
+        .panel-header.cyan-border { border-right-color: var(--cyan); }
+        .panel-header.purple-border { border-right-color: var(--purple); }
+        .panel-header.emerald-border { border-right-color: var(--emerald); }
+
+        .panel-header h2 {
+            font-size: 1.85rem;
+            font-weight: 800;
+            margin-bottom: 0.4rem;
+        }
+
+        .panel-header p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Cards Grid */
+        .cards-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
             gap: 1.8rem;
         }
 
-        .feature-card {
+        .card {
             background: var(--bg-card);
             border: 1px solid rgba(255, 255, 255, 0.08);
             border-radius: 16px;
             padding: 2rem;
-            transition: all 0.3s ease;
             position: relative;
-            overflow: hidden;
+            transition: 0.3s;
         }
 
-        .feature-card:hover {
+        .card:hover {
+            transform: translateY(-4px);
             background: var(--bg-card-hover);
-            border-color: var(--gold);
-            transform: translateY(-5px);
         }
 
-        .feature-card.exclusive {
-            border: 1px solid rgba(6, 182, 212, 0.45);
-            background: linear-gradient(160deg, #111827, #0c1b29);
-        }
+        /* Theme Borders for Cards */
+        .card-gold { border-top: 3px solid var(--gold); }
+        .card-cyan { border-top: 3px solid var(--cyan); background: linear-gradient(160deg, #111827, #0b1926); }
+        .card-purple { border-top: 3px solid var(--purple); background: linear-gradient(160deg, #111827, #1b1129); }
 
-        .feature-num {
+        .card-num {
             position: absolute;
-            top: 1.2rem;
+            top: 1rem;
             left: 1.5rem;
-            font-size: 2.5rem;
+            font-size: 2.4rem;
             font-weight: 900;
-            color: rgba(245, 158, 11, 0.12);
+            opacity: 0.1;
         }
 
-        .feature-tag {
+        .tag {
             display: inline-block;
-            background: rgba(16, 185, 129, 0.15);
-            color: var(--emerald);
-            padding: 0.25rem 0.8rem;
+            padding: 0.25rem 0.75rem;
             border-radius: 6px;
-            font-size: 0.8rem;
-            font-weight: 700;
-            margin-bottom: 1rem;
+            font-size: 0.78rem;
+            font-weight: 800;
+            margin-bottom: 0.9rem;
         }
 
-        .feature-tag.new-tag {
-            background: rgba(6, 182, 212, 0.2);
-            color: #67e8f9;
-        }
+        .tag-gold { background: rgba(245, 158, 11, 0.18); color: var(--gold-light); }
+        .tag-cyan { background: rgba(6, 182, 212, 0.18); color: #67e8f9; }
+        .tag-purple { background: rgba(168, 85, 247, 0.22); color: #e9d5ff; }
 
-        .feature-card h3 {
+        .card h3 {
             font-size: 1.3rem;
-            color: var(--gold-light);
-            margin-bottom: 1rem;
+            margin-bottom: 0.8rem;
+            color: #fff;
         }
 
-        .feature-card p {
+        .card p {
             color: var(--text-muted);
             font-size: 0.98rem;
         }
 
-        /* Interactive Simulator (What-If) */
-        .simulator-box {
-            background: linear-gradient(145deg, #111827, #0b101b);
-            border: 1px solid var(--gold);
-            border-radius: 20px;
-            padding: 2.5rem;
-            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
-        }
-
-        .sim-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 2.5rem;
-            align-items: center;
-        }
-
-        .slider-group {
-            margin-bottom: 1.4rem;
-        }
-
-        .slider-group label {
-            display: flex;
-            justify-content: space-between;
-            font-weight: 700;
-            margin-bottom: 0.4rem;
-            font-size: 0.95rem;
-        }
-
-        .slider-group input[type="range"] {
-            width: 100%;
-            accent-color: var(--gold);
-            cursor: pointer;
-        }
-
-        .sim-results {
-            background: rgba(0, 0, 0, 0.45);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 14px;
-            padding: 1.8rem;
-        }
-
-        .res-row {
-            display: flex;
-            justify-content: space-between;
-            padding: 0.85rem 0;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            gap: 1rem;
-        }
-
-        .res-row:last-child {
-            border-bottom: none;
-        }
-
-        .res-val {
-            font-weight: 800;
-            font-size: 1.1rem;
-            white-space: nowrap;
-        }
-
-        /* Comparison Table */
-        .table-wrapper {
-            overflow-x: auto;
-            background: var(--bg-card);
-            border-radius: 16px;
-            border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-            text-align: right;
-        }
-
-        th, td {
-            padding: 1.2rem 1.5rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        th {
-            background: rgba(245, 158, 11, 0.1);
-            color: var(--gold-light);
-            font-weight: 800;
-        }
-
-        .highlight-col {
-            background: rgba(16, 185, 129, 0.06);
-            color: #a7f3d0;
-            font-weight: 700;
-        }
-
-        /* Profile / About Consultant */
-        .consultant-card {
-            background: var(--bg-card);
-            border: 1px solid var(--border-color);
-            border-radius: 20px;
-            padding: 3rem;
-            text-align: center;
-        }
-
-        .consultant-card h2 {
-            color: var(--gold);
-            margin-bottom: 0.5rem;
-        }
-
-        .consultant-role {
+        .card-benefit {
+            margin-top: 1.2rem;
+            padding-top: 0.9rem;
+            border-top: 1px dashed rgba(255, 255, 255, 0.12);
+            font-size: 0.9rem;
             font-weight: 700;
             color: var(--emerald);
+        }
+
+        /* Mini Interactive Tool inside Tab 3 (Protein & Quality Calculator) */
+        .mini-tool {
+            margin-top: 2.5rem;
+            background: rgba(168, 85, 247, 0.08);
+            border: 1px solid rgba(168, 85, 247, 0.4);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .mini-tool h3 {
+            color: #e9d5ff;
+            margin-bottom: 1rem;
+        }
+
+        .tool-inputs {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.2rem;
             margin-bottom: 1.5rem;
-            font-size: 1.1rem;
         }
 
-        .consultant-pitch {
-            max-width: 850px;
-            margin: 0 auto 2rem;
-            font-size: 1.15rem;
-            color: #e2e8f0;
+        .input-box label {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
         }
 
-        .contact-actions {
-            display: flex;
+        .input-box input {
+            width: 100%;
+            background: #070b14;
+            border: 1px solid rgba(168, 85, 247, 0.5);
+            color: #fff;
+            padding: 0.7rem 1rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 700;
+        }
+
+        .tool-output {
+            background: #070b14;
+            padding: 1.2rem 1.5rem;
+            border-radius: 10px;
         
