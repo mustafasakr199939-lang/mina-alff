@@ -10,96 +10,99 @@
 *{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif}
 body{background:var(--bg);color:var(--text);line-height:1.6}
 header{background:#090d16;border-bottom:1px solid rgba(245,158,11,.3);padding:1rem 4%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
-.brand-name{font-size:1.25rem;font-weight:900;color:var(--gold);display:block}
-.brand-title{font-size:.8rem;color:var(--muted)}
+.brand-name{font-size:1.2rem;font-weight:900;color:var(--gold);display:block}
+.brand-title{font-size:.78rem;color:var(--muted)}
 .btn-wa{background:#25d366;color:#000;padding:.5rem 1rem;border-radius:8px;text-decoration:none;font-weight:800;font-size:.85rem}
-.hero{padding:2.5rem 4% 1.8rem;text-align:center;background:radial-gradient(circle at top,rgba(245,158,11,.15),transparent 70%)}
-.badge{display:inline-block;background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(245,158,11,.3);padding:.3rem 1rem;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:.8rem}
-.hero h1{font-size:1.85rem;font-weight:900;margin-bottom:.6rem}
+.hero{padding:2.2rem 4% 1.5rem;text-align:center;background:radial-gradient(circle at top,rgba(245,158,11,.15),transparent 70%)}
+.badge{display:inline-block;background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(245,158,11,.3);padding:.25rem .9rem;border-radius:50px;font-size:.8rem;font-weight:700;margin-bottom:.7rem}
+.hero h1{font-size:1.8rem;font-weight:900;margin-bottom:.5rem}
 .hero h1 span{color:var(--gold)}
-.hero p{color:var(--muted);max-width:700px;margin:0 auto;font-size:.98rem}
+.hero p{color:var(--muted);max-width:700px;margin:0 auto;font-size:.95rem}
 .tabs{background:#0d1322;padding:.8rem 3%;border-bottom:1px solid rgba(255,255,255,.08);display:flex;justify-content:center;gap:.5rem;flex-wrap:wrap}
-.tab-btn{background:var(--card);color:var(--muted);border:1px solid rgba(255,255,255,.12);padding:.6rem 1rem;border-radius:8px;font-size:.88rem;font-weight:800;cursor:pointer}
+.tab-btn{background:var(--card);color:var(--muted);border:1px solid rgba(255,255,255,.12);padding:.6rem 1rem;border-radius:8px;font-size:.85rem;font-weight:800;cursor:pointer}
 .tab-btn.active{background:rgba(245,158,11,.2);border-color:var(--gold);color:#fbbf24}
 .tab-btn.active-c{background:rgba(6,182,212,.2);border-color:var(--cyan);color:#67e8f9}
 .tab-btn.active-p{background:rgba(168,85,247,.25);border-color:var(--purple);color:#e9d5ff}
 .tab-btn.active-e{background:rgba(16,185,129,.2);border-color:var(--emerald);color:#6ee7b7}
-.panel{display:none;padding:2.5rem 4%;max-width:1200px;margin:0 auto}
+.panel{display:none;padding:2rem 4%;max-width:1200px;margin:0 auto}
 .panel.active{display:block}
-.p-head{margin-bottom:2rem;padding-right:.9rem;border-right:4px solid var(--gold)}
-.p-head h2{font-size:1.5rem;font-weight:800}
-.p-head p{color:var(--muted);font-size:.95rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
-.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:1.5rem;border-top:3px solid var(--gold)}
+.p-head{margin-bottom:1.8rem;padding-right:.9rem;border-right:4px solid var(--gold)}
+.p-head h2{font-size:1.45rem;font-weight:800}
+.p-head p{color:var(--muted);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:1.4rem;border-top:3px solid var(--gold);cursor:pointer;transition:.25s;display:flex;flex-direction:column;justify-content:space-between}
+.card:hover{transform:translateY(-4px);border-color:var(--gold);background:#161f33}
 .card.c-cyan{border-top-color:var(--cyan)}
+.card.c-cyan:hover{border-color:var(--cyan)}
 .card.c-purple{border-top-color:var(--purple)}
+.card.c-purple:hover{border-color:var(--purple)}
 .tag{display:inline-block;padding:.2rem .6rem;border-radius:5px;font-size:.75rem;font-weight:800;margin-bottom:.6rem;background:rgba(245,158,11,.15);color:#fbbf24}
 .c-cyan .tag{background:rgba(6,182,212,.15);color:#67e8f9}
 .c-purple .tag{background:rgba(168,85,247,.2);color:#e9d5ff}
-.card h3{font-size:1.15rem;margin-bottom:.5rem}
-.card p{color:var(--muted);font-size:.92rem}
-.benefit{margin-top:.9rem;padding-top:.7rem;border-top:1px dashed rgba(255,255,255,.12);color:var(--emerald);font-size:.85rem;font-weight:700}
-.box{margin-top:2rem;background:var(--card);border:1px solid var(--purple);border-radius:14px;padding:1.5rem}
-.inputs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin:1rem 0}
-.inputs label{display:block;font-size:.82rem;color:var(--muted);margin-bottom:.3rem}
-.inputs input{width:100%;background:#070b14;border:1px solid var(--purple);color:#fff;padding:.6rem;border-radius:7px;font-weight:700}
-.out{background:#070b14;padding:1rem;border-radius:9px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+.card h3{font-size:1.12rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.9rem}
+.run-btn{margin-top:1rem;background:rgba(245,158,11,.15);color:#fbbf24;border:1px solid rgba(245,158,11,.4);padding:.55rem;border-radius:8px;text-align:center;font-weight:800;font-size:.85rem}
+.c-cyan .run-btn{background:rgba(6,182,212,.15);color:#67e8f9;border-color:rgba(6,182,212,.4)}
+.c-purple .run-btn{background:rgba(168,85,247,.2);color:#e9d5ff;border-color:rgba(168,85,247,.4)}
+
+/* Modal Interactive Window */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:999;justify-content:center;align-items:center;padding:1rem}
+.modal-bg.show{display:flex}
+.modal-box{background:#111827;border:1px solid var(--gold);border-radius:16px;max-width:650px;width:100%;padding:1.8rem;position:relative;max-height:90vh;overflow-y:auto}
+.close-modal{position:absolute;top:1rem;left:1rem;background:var(--danger);color:#fff;border:none;width:32px;height:32px;border-radius:8px;font-weight:900;cursor:pointer}
+.m-title{color:var(--gold);font-size:1.3rem;font-weight:900;margin-bottom:.4rem}
+.m-sub{color:var(--muted);font-size:.9rem;margin-bottom:1.2rem}
+.m-field{margin-bottom:1rem}
+.m-field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.m-field input,.m-field select{width:100%;background:#070b14;border:1px solid rgba(255,255,255,.2);color:#fff;padding:.65rem;border-radius:8px;font-weight:700}
+.m-action{width:100%;background:var(--emerald);color:#000;border:none;padding:.75rem;border-radius:8px;font-weight:900;font-size:.95rem;cursor:pointer;margin-top:.5rem}
+.m-res{margin-top:1.2rem;background:#070b14;border:1px solid rgba(16,185,129,.4);padding:1rem;border-radius:10px;font-size:.92rem}
+
+/* Simulator & Table */
+.box{background:var(--card);border:1px solid var(--emerald);border-radius:14px;padding:1.5rem}
 .slider-row{margin-bottom:1rem}
 .slider-row label{display:flex;justify-content:space-between;font-weight:700;font-size:.9rem}
 .slider-row input{width:100%;accent-color:var(--emerald)}
-table{width:100%;border-collapse:collapse;margin-top:2rem;background:var(--card);border-radius:12px;overflow:hidden}
-th,td{padding:.9rem;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:.9rem}
+.out{background:#070b14;padding:1rem;border-radius:9px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:1rem}
+table{width:100%;border-collapse:collapse;margin-top:1.8rem;background:var(--card);border-radius:12px;overflow:hidden}
+th,td{padding:.85rem;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:.88rem}
 th{background:rgba(16,185,129,.15);color:#6ee7b7}
-footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.82rem;border-top:1px solid rgba(255,255,255,.08);margin-top:2rem}
+footer{text-align:center;padding:1.5rem;color:var(--muted);font-size:.8rem;border-top:1px solid rgba(255,255,255,.08);margin-top:2rem}
 </style>
 </head>
 <body>
+
 <header>
 <div><span class="brand-name">مصطفى صقر | Mostafa Sakr</span><span class="brand-title">مستشار نظم ذكاء العمليات وتحسين التكاليف الصناعية</span></div>
 <a href="https://wa.meً%20أستاذ%20مصطفى،%20مهتم%20بعرض%20منظومة%20مصانع%20الأعلاف" target="_blank" class="btn-wa">واتساب مباشر</a>
 </header>
 
 <div class="hero">
-<div class="badge">المنظومة الصناعية المتكاملة (10 وحدات ذكاء اصطناعي) — المنيا</div>
+<div class="badge">اضغط على أي وحدة بالأسفل لتشغيلها وتجربتها عملياً الآن</div>
 <h1>نظام <span>ذكاء العمليات ومراقبة التكاليف</span> لمصانع الأعلاف</h1>
-<p>غرفة عمليات يومية تربط المخزن بخط الإنتاج والمكبس والعملاء بصافي الربح الفعلي والسيولة لحظة بلحظة.</p>
+<p>منظومة تفاعلية حية تربط المخزن بخط الإنتاج والمكبس والعملاء بصافي الربح الفعلي لحظة بلحظة.</p>
 </div>
 
 <div class="tabs">
 <button class="tab-btn active" onclick="openTab('t1',this,'active')">1. المنظومة الأساسية (5)</button>
 <button class="tab-btn" onclick="openTab('t2',this,'active-c')">2. حماية السيولة والمكبس (3)</button>
 <button class="tab-btn" onclick="openTab('t3',this,'active-p')">3. أحدث الإضافات الحصرية (2)</button>
-<button class="tab-btn" onclick="openTab('t4',this,'active-e')">4. حاسبة المحاكاة والمقارنة</button>
+<button class="tab-btn" onclick="openTab('t4',this,'active-e')">4. المحاكاة الشاملة والمقارنة</button>
 </div>
 
 <div id="t1" class="panel active">
-<div class="p-head"><h2>القسم الأول: وحدات التشغيل والتسعير الأساسية</h2><p>الربط اليومي بين المخزن، التركيبات، خط الإنتاج، وصافي الربح اللحظي</p></div>
+<div class="p-head"><h2>القسم الأول: وحدات التشغيل والتسعير الأساسية</h2><p>اضغط على أي بطاقة لفتح شاشة التشغيل التفاعلية الخاصة بها</p></div>
 <div class="grid">
-<div class="card"><span class="tag">01 | Executive AI</span><h3>لوحة المدير العام والتقرير الذكي</h3><p>شاشة واحدة تعرض يومياً: إجمالي الإنتاج، متوسط تكلفة الطن، نسبة الهالك، وصافي الربح الفعلي، مع ملخص تنفيذي بالذكاء الاصطناعي يحدد المشكلة والمطلوب لغدٍ.</p><div class="benefit">✓ قرارات يومية واضحة في 30 ثانية</div></div>
-<div class="card"><span class="tag">02 | What-If Pricing</span><h3>حاسبة التركيبة والتسعير اللحظي</h3><p>ربط أسعار الخامات الستة الأساسية بنسب التركيبات ومصاريف التشغيل؛ عند زيادة الذرة أو الصويا 10% يحدّث النظام تكلفة الطن وسعر البيع المقترح في ثانية.</p><div class="benefit">✓ حماية فورية لهامش الربح</div></div>
-<div class="card"><span class="tag">03 | Waste Detector</span><h3>كاشف الهالك والمخزون الاستباقي</h3><p>يقارن الخامات المنصرفة بالإنتاج المعبأ الفعلي في كل وردية، ويطلق إنذاراً أحمر عند تجاوز الهالك (1.5%) ويحسب الخسارة بالجنيه، مع تنبيه قبل نفاد أي خامة بـ 6 أيام.</p><div class="benefit">✓ وقف الهالك الخفي ومنع توقف الإنتاج</div></div>
-<div class="card"><span class="tag">04 | AI Invoice Scanner</span><h3>قارئ الفواتير بالذكاء الاصطناعي</h3><p>يدخل أمين المخزن الفاتورة ويستخرج الذكاء الاصطناعي الصنف والكمية والسعر ويحدّث أرصدة المخازن ومتوسط أسعار الخامات بضغطة واحدة بدون أخطاء يدوية.</p><div class="benefit">✓ توفير 80% من وقت الإدخال المحاسبي</div></div>
-<div class="card"><span class="tag">05 | Least-Cost AI</span><h3>مُحسِّن التركيبة بأقل تكلفة</h3><p>عند غلاء أي خامة، تجرب الخوارزمية آلاف التوليفات وتستخرج أرخص تركيبة تحقق نفس نسبة البروتين والطاقة المطلوبة وتحسب لك الوفورات الشهرية بالآلاف.</p><div class="benefit">✓ توفير 3% إلى 7% من تكلفة الخامات شهرياً</div></div>
+<div class="card" onclick="openTool(1)"><div><span class="tag">01 | Executive AI</span><h3>لوحة المدير العام والتقرير الذكي</h3><p>ملخص يومي لإجمالي الإنتاج، تكلفة الطن، نسبة الهالك، وصافي الربح الفعلي مع توصية الذكاء الاصطناعي لغدٍ.</p></div><div class="run-btn">▶ اضغط لتشغيل التقرير الذكي</div></div>
+<div class="card" onclick="openTool(2)"><div><span class="tag">02 | What-If Pricing</span><h3>حاسبة التركيبة والتسعير اللحظي</h3><p>تحديث فوري لتكلفة الطن وسعر البيع المقترح في ثانية واحدة فور تغير أسعار الذرة أو الصويا.</p></div><div class="run-btn">▶ اضغط لتجربة التسعير اللحظي</div></div>
+<div class="card" onclick="openTool(3)"><div><span class="tag">03 | Waste Detector</span><h3>كاشف الهالك والمخزون الاستباقي</h3><p>مقارنة المنصرف بالإنتاج المعبأ، وإطلاق إنذار أحمر عند تجاوز الهالك 1.5% مع تنبيه قبل نفاد الخامات بـ 6 أيام.</p></div><div class="run-btn">▶ اضغط لاختبار كاشف الهالك</div></div>
+<div class="card" onclick="openTool(4)"><div><span class="tag">04 | AI Invoice Scanner</span><h3>قارئ الفواتير بالذكاء الاصطناعي</h3><p>استخراج آلي للصنف والكمية والسعر وتحديث رصيد المخزن ومتوسط الأسعار بضغطة واحدة.</p></div><div class="run-btn">▶ اضغط لتجربة قارئ الفواتير</div></div>
+<div class="card" onclick="openTool(5)"><div><span class="tag">05 | Least-Cost AI</span><h3>مُحسِّن التركيبة بأقل تكلفة</h3><p>تجربة آلاف التوليفات لاستخراج أرخص تركيبة بنفس نسبة البروتين والطاقة وحساب الوفورات الشهرية.</p></div><div class="run-btn">▶ اضغط لتشغيل خوارزمية التوفير</div></div>
 </div>
 </div>
 
 <div id="t2" class="panel">
-<div class="p-head" style="border-right-color:var(--cyan)"><h2>القسم الثاني: حماية السيولة والوزن المفقود وصيانة المكبس</h2><p>حلول متخصصة لمشاكل التصنيع اليومية التي تلتهم الأرباح ولا تكشفها البرامج العادية</p></div>
+<div class="p-head" style="border-right-color:var(--cyan)"><h2>القسم الثاني: حماية السيولة والوزن المفقود وصيانة المكبس</h2><p>اضغط على أي بطاقة لتجربة الأداة التفاعلية الخاصة بها</p></div>
 <div class="grid">
-<div class="card c-cyan"><span class="tag">06 | Moisture & Shrinkage</span><h3>كاشف خسارة الرطوبة والوزن المفقود</h3><p>يقيس الفرق بين رطوبة الخامات الداخلة ورطوبة الشكائر الخارجة بعد الكبس والتبريد؛ لينبه مدير الإنتاج لضبط البخار ويحسب قيمة الأطنان المتبخرة بالجنيه في كل وردية.</p><div class="benefit">✓ استرداد 1% إلى 2% من الوزن المتبخر</div></div>
-<div class="card c-cyan"><span class="tag">07 | Credit Radar</span><h3>رادار مديونيات التجار والبيع الآجل</h3><p>يربط مبيعات الآجل بالسيولة؛ يضع حداً ائتمانياً ذكياً لكل تاجر ومزرعة، يرسل تنبيهات التحصيل المبكر، ويوقف البيع الآجل تلقائياً لمن يتجاوز فترة السماح.</p><div class="benefit">✓ حماية سيولة المصنع من التعثر</div></div>
-<div class="card c-cyan"><span class="tag">08 | Pelleting AI</span><h3>متنبئ صيانة المكبس والداي والكهرباء</h3><p>يراقب عدد الأطنان المارة على "الداي" ويربطها بأمبير الكهرباء ونسبة العلف الناعم، ليعطي إنذاراً مبكراً قبل تلف الداي بأسبوع ويمنع توقف خط الإنتاج المفاجئ.</p><div class="benefit">✓ خفض الكهرباء ومنع الأعطال المفاجئة</div></div>
-</div>
-</div>
-
-<div id="t3" class="panel">
-<div class="p-head" style="border-right-color:var(--purple)"><h2>القسم الثالث: أحدث الإضافات الحصرية (الموردين والشراء الاستراتيجي)</h2><p>حماية المصنع من تلاعب نسب البروتين وتوجيه سيولة الشراء نحو أعلى عائد</p></div>
-<div class="grid">
-<div class="card c-purple"><span class="tag">09 | Quality & True Cost AI</span><h3>فاحص جودة الخامات وسعر البروتين الفعلي</h3><p>بمجرد إدخال نتيجة تحليل المعمل لسيارة الصويا أو الجلوتين على البوابة، يحسب النظام السعر العادل بناءً على البروتين الفعلي ويخصم الفرق من فاتورة المورد تلقائياً.</p><div class="benefit">✓ منع الخسارة من استلام خامات ناقصة البروتين</div></div>
-<div class="card c-purple"><span class="tag">10 | Smart Procurement AI</span><h3>رادار قرار الشراء والتخزين الاستراتيجي</h3><p>يحلل معدل سحب المصنع اليومي وسعة الصوامع، ويعطي صاحب المصنع توصية بالكمية المثلى للشراء بالسيولة المتاحة للحماية من موجات ارتفاع الأسعار.</p><div class="benefit">✓ توجيه السيولة نحو الخامة الأعلى توفيراً</div></div>
-</div>
-
-<div class="box">
-<h3 style="color:#e9d5ff">تجربة حية: حاسبة خصم فرق البروتين عند استلام الخامات</h3>
-<div class="inputs">
-<div><label>سعر الطن المتفق عليه (ج.م)</label><input type="number" id="p1" value="21000" oninput="calcP()"></div>
+<div class="card c-cyan" onclick="openTool(6)"><div><span class="tag">06 | Moisture & Shrinkage</span><h3>كاشف خسارة الرطوبة والوزن المفقود</h3><p>حساب الفرق الدقيق بين رطوبة الخامات الداخلة والشكائر الخارجة وتقدير خسارة التبخر بالجنيه في كل وردية.</p></div><div class="run-btn">▶ اضغط لحساب فقد الرطوبة</div></div>
+<div class="card c-cyan" onclick="openTool(7)"><div><span class="tag">07 | Credit Radar</span><h3>رادار مديونيات التجار والبيع الآجل</h3><p>مراقبة الحدود الائتمانية للتجار والمزارع وإيقاف البيع الآجل تلقائياً عند تجاوز فترة السماح لحماية السيولة.</p></div><div class="run-btn">▶ اضغط لفحص رادار الآجل</div></div>
